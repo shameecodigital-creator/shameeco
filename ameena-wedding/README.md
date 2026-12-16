@@ -85,19 +85,14 @@ This lets anyone add a wish but nobody edit or delete existing ones.
 
 ---
 
-## After deploying: fix the WhatsApp preview link
+## Live site
 
-`img/og-preview.jpg` is the picture that shows when the link is shared on WhatsApp, Facebook
-or Instagram. WhatsApp needs the **full** address, so once you know your live URL, open
-`index.html` and change these two lines:
+**https://shameeco.vercel.app** — deployed from this repo, branch `main`, Vercel project
+`shameeco` with Root Directory set to `ameena-wedding`. Every push to `main` redeploys it.
 
-```html
-<meta property="og:image" content="https://YOUR-SITE.vercel.app/img/og-preview.jpg">
-<meta name="twitter:image" content="https://YOUR-SITE.vercel.app/img/og-preview.jpg">
-```
-
-Deploy cheythathinu shesham ee randu line maathram maattiyaal mathi. Push cheythu 1 minute
-kazhinju WhatsApp-il link ayachu nokkuka.
+The WhatsApp / Facebook share preview (`og:image`) is already pointing at the live address.
+If the site ever moves to another domain, update the `og:url`, `og:image` and `twitter:image`
+tags at the top of `index.html`.
 
 ---
 
