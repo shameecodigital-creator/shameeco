@@ -87,7 +87,7 @@ This lets anyone add a wish but nobody edit or delete existing ones.
 
 ## Live site
 
-**https://shameeco-wedding.vercel.app** — deployed from this repo, branch `main`, Vercel project
+**https://shameeco.vercel.app** — deployed from this repo, branch `main`, Vercel project
 `shameeco-wedding` with Root Directory set to `ameena-wedding`. Every push to `main` redeploys it.
 
 The WhatsApp / Facebook share preview (`og:image`) is already pointing at the live address.
